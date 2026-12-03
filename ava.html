@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Customer Experience Demo</title>
+    <title>Customer Experience Demo</title>
 
     <style>
         * {
@@ -59,12 +59,7 @@
             font-weight: bold;
         }
 
-        h2 {
-            color: #142d4e;
-            margin-top: 15px;
-        }
-
-        h3 {
+        h2, h3 {
             color: #142d4e;
         }
 
@@ -97,14 +92,28 @@
             color: #657282;
             font-size: 13px;
         }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+
+            .container {
+                margin: 20px auto;
+            }
+        }
     </style>
 </head>
 
 <body>
 
     <header>
-        <h1>Testing</h1>
-        <p>Customer Experience Demonstration</p>
+        <h1>Customer Experience Testing</h1>
+        <p>Interactive Virtual Assistant Demonstration</p>
     </header>
 
     <main class="container">
@@ -115,68 +124,114 @@
 
             <h2>Updating Your Payment Details</h2>
 
-            <h3>Your Scenario</h3>
+            <h3>Step 1: Understand Your Scenario</h3>
 
             <p>
                 Imagine you are a business owner and an
-                existing client.
+                existing customer of a company that provides
+                ongoing business support services.
             </p>
 
             <p>
                 Your business has recently changed its
-                bank account, and you need to update the
-                direct debit details for your 
-                subscription to ensure future payments
-                are not interrupted.
+                bank account. You need to update the
+                direct debit details associated with your
+                subscription so that future payments
+                continue without interruption.
             </p>
 
             <div class="details">
-                <strong>Your Customer Details</strong>
+                <strong>Your Test Customer Details</strong>
 
                 <p>Name: John Smith</p>
                 <p>Business: ABC Consulting</p>
                 <p>Client Number: EMP123456</p>
             </div>
 
-            <h3>Your Objectives</h3>
+            <h3>Step 2: Complete These Tasks</h3>
 
-            <ul>
-                <li>Find out how to update your direct debit details.</li>
-                <li>Obtain the relevant form.</li>
-                <li>Understand where to submit the completed form.</li>
-            </ul>
+            <ol>
+                <li>
+                    Find out how to change the bank account
+                    used for your direct debit payments.
+                </li>
+                <li>
+                    Ask where you can obtain the required
+                    direct debit change form.
+                </li>
+                <li>
+                    Find out where to submit the completed
+                    form.
+                </li>
+            </ol>
 
-            <h3>Instructions</h3>
+            <h3>Step 3: Start the Conversation</h3>
 
             <div class="instructions">
-                Click on the chat icon in the bottom-right
-                corner of this page to start a conversation
-                with Penny.
-
-                <p>
-                    Interact with Penny as you would in a
-                    real-life situation. Use your own words
-                    and feel free to ask follow-up questions.
-                </p>
+                <ol>
+                    <li>
+                        Click the chat icon in the
+                        bottom-right corner of this page.
+                    </li>
+                    <li>
+                        Start a conversation with the
+                        virtual assistant.
+                    </li>
+                    <li>
+                        Explain your situation naturally,
+                        as you would to a customer
+                        service representative.
+                    </li>
+                    <li>
+                        Provide the fictional customer
+                        details above if requested.
+                    </li>
+                    <li>
+                        Ask follow-up questions until
+                        you have completed all three tasks.
+                    </li>
+                    <li>
+                        Close the chat when finished.
+                    </li>
+                </ol>
             </div>
 
             <p class="notice">
-                This is a demonstration environment.
-                Please do not provide real personal,
-                banking or payment information.
+                This is a demonstration.
+                Do not enter real customer information,
+                bank account numbers, or payment details.
+                Do not submit any actual payment forms.
             </p>
 
         </section>
 
         <section class="card">
 
-            <h2>Reflect on Your Experience</h2>
+            <h2>Step 4: Reflect on Your Experience</h2>
+
+            <p>
+                After completing the conversation,
+                consider the following:
+            </p>
 
             <ul>
-                <li>How easy was it to explain your request?</li>
-                <li>How much effort was required?</li>
-                <li>How natural did the conversation feel?</li>
-                <li>Were you able to achieve your objectives?</li>
+                <li>
+                    How easy was it to explain your request?
+                </li>
+                <li>
+                    How many steps were required to
+                    obtain the information?
+                </li>
+                <li>
+                    Did the assistant understand your
+                    questions and follow-ups?
+                </li>
+                <li>
+                    Did the conversation feel natural?
+                </li>
+                <li>
+                    Were you able to complete all three tasks?
+                </li>
             </ul>
 
         </section>
@@ -184,14 +239,26 @@
     </main>
 
     <footer>
-        Customer Experience Demonstration |
-        Powered by Genesys Cloud
+        Customer Experience Demonstration
     </footer>
 
-    <!-- ====================================== -->
-    <!-- AVA GENESYS MESSENGER DEPLOYMENT       -->
-    <!-- Paste your AVA deployment code here    -->
-    <!-- ====================================== -->
+
+<script type="text/javascript" charset="utf-8">
+  (function (g, e, n, es, ys) {
+    g['_genesysJs'] = e;
+    g[e] = g[e] || function () {
+      (g[e].q = g[e].q || []).push(arguments)
+    };
+    g[e].t = 1 * new Date();
+    g[e].c = es;
+    ys = document.createElement('script'); ys.async = 1; ys.src = n; ys.charset = 'utf-8'; document.head.appendChild(ys);
+  })(window, 'Genesys', 'https://apps.mypurecloud.com.au/genesys-bootstrap/genesys.min.js', {
+    environment: 'prod-apse2',
+    deploymentId: 'bce3b11b-3c64-43a3-9066-b83b434a317f'
+  });
+</script>
+
+    
 
 </body>
 </html>
